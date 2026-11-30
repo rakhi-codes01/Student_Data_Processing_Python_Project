@@ -1,0 +1,19 @@
+student_id,name,department,gender,maths,science,english,attendance_pct,city,total,average,percentage,grade,result,rank,remark
+101,Asha Rao,CSE,F,92.0,88.0,79.0,95.0,Pune,259.0,86.33333333333333,86.33333333333333,A,Pass,5,Qualified
+102,Ravi Kumar,ECE,M,67.0,72.0,80.0,81.5,Delhi,219.0,73.0,73.0,B,Pass,12,Qualified
+103,Meena Iyer,CSE,F,45.0,52.0,58.0,60.0,Chennai,155.0,51.666666666666664,51.66666666666667,D,Pass,16,Qualified
+104,Sameer Khan,MECH,M,77.0,66.0,70.0,74.0,Delhi,213.0,71.0,71.0,B,Pass,13,Qualified
+105,Priya Sharma,ECE,F,85.0,89.0,91.0,92.0,Jaipur,265.0,88.33333333333333,88.33333333333333,A,Pass,2,Qualified
+106,Aman Gupta,MECH,M,30.0,55.0,60.0,65.0,Panipat,145.0,48.333333333333336,48.333333333333336,E,Fail,17,Needs Improvement
+107,Kiran Das,CSE,M,88.0,90.0,86.0,88.0,Kolkata,264.0,88.0,88.0,A,Pass,4,Qualified
+108,Riya Verma,ECE,F,78.0,82.0,80.0,85.0,Delhi,240.0,80.0,80.0,A,Pass,9,Qualified
+109,Rohit Singh,MECH,M,65.0,70.0,72.0,78.0,Jaipur,207.0,69.0,69.0,C,Pass,14,Qualified
+110,Neha Singh,CSE,F,90.0,85.0,82.0,79.5,Pune,257.0,85.66666666666667,85.66666666666667,A,Pass,7,Qualified
+111,Arjun Patel,ECE,M,77.0,75.0,80.0,90.0,Ahmedabad,232.0,77.33333333333333,77.33333333333333,B,Pass,10,Qualified
+112,Simran Kaur,CSE,F,76.0,84.0,89.0,91.0,Unknown,249.0,83.0,83.0,A,Pass,8,Qualified
+113,Vikas Yadav,MECH,M,28.0,32.0,45.0,68.0,Panipat,105.0,35.0,35.0,E,Fail,18,Needs Improvement
+114,Anjali Gupta,ECE,F,82.0,86.0,90.0,96.0,Delhi,258.0,86.0,86.0,A,Pass,6,Qualified
+115,Rahul Jain,CSE,M,72.0,78.0,75.0,82.0,Jaipur,225.0,75.0,75.0,B,Pass,11,Qualified
+116,Pooja Saini,MECH,F,88.0,92.0,85.0,94.0,Panipat,265.0,88.33333333333333,88.33333333333333,A,Pass,2,Qualified
+117,Deepak Kumar,ECE,M,55.0,60.0,65.0,72.0,Delhi,180.0,60.0,60.0,C,Pass,15,Qualified
+118,Sneha Patel,CSE,F,95.0,92.0,94.0,98.0,Pune,281.0,93.66666666666667,93.66666666666667,A+,Pass,1,Qualified

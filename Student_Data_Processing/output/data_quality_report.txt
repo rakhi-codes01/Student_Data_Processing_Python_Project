@@ -1,0 +1,35 @@
+
+========================================
+DATA QUALITY REPORT
+Date: 2026-11-30
+========================================
+
+STUDENT DATA
+Rows before: 20
+Exact duplicates: 2
+Duplicates removed: 2
+Missing before: {'student_id': 0, 'name': 0, 'department': 0, 'gender': 0, 'maths': 1, 'science': 0, 'english': 1, 'attendance_pct': 0, 'city': 1}
+Invalid values: 1
+Numeric values filled: 3
+Numeric strategy: median
+Text missing: 1
+Text strategy: Unknown
+Rows after: 18
+Conflicting IDs: Empty DataFrame
+Columns: [student_id, name, department, gender, maths, science, english, attendance_pct, city]
+Index: []
+
+SALES DATA
+Rows before: 20
+Exact duplicates: 2
+Duplicates removed: 2
+Missing before: {'order_id': 0, 'product': 0, 'category': 0, 'region': 1, 'quantity': 1, 'unit_price': 1, 'order_date': 0}
+Invalid values: 1
+Numeric values filled: 3
+Numeric strategy: median
+Text missing: 1
+Text strategy: Unknown
+Rows after: 18
+Conflicting IDs: Empty DataFrame
+Columns: [order_id, product, category, region, quantity, unit_price, order_date]
+Index: []
